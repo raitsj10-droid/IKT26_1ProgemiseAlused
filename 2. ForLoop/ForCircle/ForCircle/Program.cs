@@ -38,6 +38,9 @@
                 }
                 Console.WriteLine();
             }
+            Console.WriteLine("-----------------------------------------");
+            Console.WriteLine($"Ringi ümbermõõt: {2 * Math.PI * radius}");
+            Console.WriteLine($"Ringi pindala: {Math.PI * Math.Pow(radius, 2)}");
         }
     }
 }
