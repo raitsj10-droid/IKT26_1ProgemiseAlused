@@ -68,9 +68,9 @@
         {
             Console.WriteLine("Sisesta ristküliku kahe külje mõõdud");
             Console.WriteLine("Pikkus");
-            int height = int.Parse(Console.ReadLine());
+            int height = Convert.ToInt32(Console.ReadLine());
             Console.WriteLine("Laius");
-            int width = int.Parse(Console.ReadLine());
+            int width = Convert.ToInt32(Console.ReadLine());
             Console.WriteLine();
 
             for (int row = 1; row <= height; row++)
@@ -97,7 +97,7 @@
         static void Ruut()
         {
             Console.WriteLine("Sisesta ruudu külje pikkus");
-            int length = int.Parse(Console.ReadLine());
+            int length = Convert.ToInt32(Console.ReadLine());
 
             for (int row = 1; row <= length; row++)
             {
@@ -121,7 +121,26 @@
         }
         static void Trapets()
         {
-
+            Console.WriteLine("Kirjuta mõõtmed");
+            
+            Console.WriteLine("Esimene alus");
+            int a = Convert.ToInt32(Console.ReadLine());
+            
+            Console.WriteLine("Teine alus");
+            int b = Convert.ToInt32(Console.ReadLine());
+            
+            Console.WriteLine("Esimene haar");
+            int c = Convert.ToInt32(Console.ReadLine());
+            
+            Console.WriteLine("Teine haar");
+            int d = Convert.ToInt32(Console.ReadLine());
+            
+            Console.WriteLine("Kõrgus");
+            int h = Convert.ToInt32(Console.ReadLine());
+            
+            Console.WriteLine();
+            Console.WriteLine($"Trapetsi pindala on: {((a + b) * h) / 2}");
+            Console.WriteLine($"Trapetsi ümbermõõt on: {a + b + c + d}");
         }
     }
 }
