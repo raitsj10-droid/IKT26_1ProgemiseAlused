@@ -96,7 +96,26 @@
         }
         static void Ruut()
         {
-            
+            Console.WriteLine("Sisesta ruudu külje pikkus");
+            int length = int.Parse(Console.ReadLine());
+
+            for (int row = 1; row <= length; row++)
+            {
+                for (int column = 1; column <= length; column++)
+                {
+                    string mark;
+                    if (row == column || row + length <= +1)
+                    {
+                        mark = "*";
+                    }
+                    else
+                    {
+                        mark = "*";
+                    }
+                    Console.WriteLine(mark);
+                }
+                Console.WriteLine();
+            }
         }
         static void Trapets()
         {
