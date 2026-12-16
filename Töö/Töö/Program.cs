@@ -9,6 +9,7 @@
             Console.WriteLine("2. Ristkülik");
             Console.WriteLine("3. Ruut");
             Console.WriteLine("4. Trapets");
+            Console.WriteLine();
             int method = Convert.ToInt32(Console.ReadLine());
             Console.WriteLine("--------------------------------------------");
 
@@ -64,11 +65,37 @@
             Console.WriteLine($"Püramiidi 3D pindala on: {Math.Pow(a, 2) + 2 * a * height}");
         }
         static void Ristkülik()
-        { 
-            
+        {
+            Console.WriteLine("Sisesta ristküliku kahe külje mõõdud");
+            Console.WriteLine("Pikkus");
+            int height = int.Parse(Console.ReadLine());
+            Console.WriteLine("Laius");
+            int width = int.Parse(Console.ReadLine());
+            Console.WriteLine();
+
+            for (int row = 1; row <= height; row++)
+            {
+                for (int column = 1; column <= width; column++)
+                {
+                    string mark;
+                    if (row == column || row + column <= +1)
+                    {
+                        mark = "*";
+                    }
+                    else
+                    {
+                        mark = "*";
+                    }
+                    Console.Write(mark);
+                }
+                Console.WriteLine();
+            }
+            Console.WriteLine();
+            Console.WriteLine($"Ristküliku pindala on: {height * width}");
+            Console.WriteLine($"Ristküliku ümbermõõt on: {2* (height + width)}");
         }
         static void Ruut()
-        { 
+        {
             
         }
         static void Trapets()
