@@ -112,10 +112,12 @@
                     {
                         mark = "*";
                     }
-                    Console.WriteLine(mark);
+                    Console.Write(mark);
                 }
                 Console.WriteLine();
             }
+            Console.WriteLine($"Ruudu pindala on: {length * length}");
+            Console.WriteLine($"Ruudu ümbermõõt on: {4 * length}");
         }
         static void Trapets()
         {
